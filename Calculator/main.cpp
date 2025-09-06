@@ -29,7 +29,7 @@ int main() {
     double num1, num2, result;
     int factNum;
 
-    cout << "Добро пожаловать в калькулятор! ТЕСТ 123 456 789" << endl;
+    cout << "Добро пожаловать в калькулятор! ТЕСТ 123 456 789 123 4567 89" << endl;
 
     do {
         printMenu();
